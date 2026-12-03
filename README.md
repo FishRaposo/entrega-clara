@@ -142,7 +142,7 @@ e roda sem exigir Docker, WSL ou banco (PostgreSQL é opcional).
 document and a brute-force route optimizer. They described two halves of one system, so the decision
 was to build the system. The brute force (`LegacyBruteForceTSPSolver`) stayed as the baseline and the
 correctness oracle — and became the fictional company's first router, replaced with a documented
-rationale. It then became a portfolio piece: conventional engineering (domain, transactions,
+rationale. It then became an application proof: conventional engineering (domain, transactions,
 algorithms, trade-offs) that complements applied-AI work, and a default run that needs no Docker, WSL
 or database (PostgreSQL is optional). [The full story is in docs/origin.md](docs/origin.md),
 including why iFood came afterwards.
