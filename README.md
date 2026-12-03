@@ -1,5 +1,19 @@
 # Entrega Clara
 
+**Route planning on real São Paulo streets, inside a delivery product that actually uses it.**
+
+A pathfinding assignment is a function; a delivery product is a system. Entrega Clara runs ALT and Dijkstra over a real OpenStreetMap graph, batches orders under pickup-before-dropoff precedence, and lets the courier drive the computed route while the customer watches.
+
+[**Live demo**](https://fishraposo.github.io/entrega-clara/)
+
+## What you get
+
+- Search ladder measured on real streets: ALT landmarks finish in 70 expansions where Dijkstra needs 167
+- Pickup-before-dropoff batching with precedence constraints
+- Courier view and customer tracking on the same route
+- Pure standard library for the search, with recorded benchmarks
+
+---
 [![CI](https://github.com/FishRaposo/entrega-clara/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/FishRaposo/entrega-clara/actions/workflows/ci.yml)
 
 **Pathfinding under real constraints, framed as a São Paulo food-delivery platform.** It began as two
