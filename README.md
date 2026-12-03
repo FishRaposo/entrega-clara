@@ -333,3 +333,6 @@ built.
 
 The governing product specification is
 [the seed design](docs/superpowers/specs/2026-08-29-food-delivery-platform-seed-design.md).
+---
+
+Built by [Vinícius Raposo](https://fishraposo.github.io) — more work, and contact for fixed-price engagements.
